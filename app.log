@@ -1,0 +1,158 @@
+2026-03-26 12:42:25,819 - INFO - Inicio de la aplicación
+2026-03-26 12:42:28,686 - WARNING -  * Debugger is active!
+2026-03-26 12:42:28,720 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:43:39,338 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\auth.py', reloading
+2026-03-26 12:43:43,296 - INFO - Inicio de la aplicación
+2026-03-26 12:43:46,651 - WARNING -  * Debugger is active!
+2026-03-26 12:43:46,657 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:43:50,199 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\auth.py', reloading
+2026-03-26 12:43:53,831 - INFO - Inicio de la aplicación
+2026-03-26 12:43:55,655 - WARNING -  * Debugger is active!
+2026-03-26 12:43:55,663 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:44:43,315 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\auth.py', reloading
+2026-03-26 12:44:46,548 - INFO - Inicio de la aplicación
+2026-03-26 12:44:49,433 - WARNING -  * Debugger is active!
+2026-03-26 12:44:49,439 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:45:13,061 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\auth.py', reloading
+2026-03-26 12:45:17,356 - INFO - Inicio de la aplicación
+2026-03-26 12:45:20,085 - WARNING -  * Debugger is active!
+2026-03-26 12:45:20,096 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:45:43,333 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\auth.py', reloading
+2026-03-26 12:45:46,215 - INFO - Inicio de la aplicación
+2026-03-26 12:45:48,037 - WARNING -  * Debugger is active!
+2026-03-26 12:45:48,043 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:46:55,620 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\__init__.py', reloading
+2026-03-26 12:48:40,716 - INFO - Inicio de la aplicación
+2026-03-26 12:48:42,695 - WARNING -  * Debugger is active!
+2026-03-26 12:48:42,702 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:48:44,954 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\__init__.py', reloading
+2026-03-26 12:48:48,693 - INFO - Inicio de la aplicación
+2026-03-26 12:48:53,215 - WARNING -  * Debugger is active!
+2026-03-26 12:48:53,222 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:51:16,716 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\__init__.py', reloading
+2026-03-26 12:51:20,574 - INFO - Inicio de la aplicación
+2026-03-26 12:51:23,539 - WARNING -  * Debugger is active!
+2026-03-26 12:51:23,545 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:57:38,408 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\auth.py', reloading
+2026-03-26 12:57:40,880 - INFO - Inicio de la aplicación
+2026-03-26 12:57:43,616 - WARNING -  * Debugger is active!
+2026-03-26 12:57:43,623 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 12:57:47,574 - INFO - 127.0.0.1 - - [26/Mar/2026 12:57:47] "GET / HTTP/1.1" 200 -
+2026-03-26 13:00:05,411 - INFO - 127.0.0.1 - - [26/Mar/2026 13:00:05] "GET / HTTP/1.1" 200 -
+2026-03-26 13:00:09,361 - INFO - 127.0.0.1 - - [26/Mar/2026 13:00:09] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:00:22,969 - WARNING - Intento fallido de login - Email: juan@example.com
+2026-03-26 13:00:22,976 - INFO - 127.0.0.1 - - [26/Mar/2026 13:00:22] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:00:22,989 - INFO - 127.0.0.1 - - [26/Mar/2026 13:00:22] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:00:41,288 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 13:00:41,289 - INFO - 127.0.0.1 - - [26/Mar/2026 13:00:41] "[35m[1mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 500 -
+2026-03-26 13:01:03,289 - INFO - Login exitoso - ID: 1, Email: juan@example.com
+2026-03-26 13:01:03,302 - INFO - 127.0.0.1 - - [26/Mar/2026 13:01:03] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:01:03,336 - ERROR - Error: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-26 13:01:03,338 - INFO - 127.0.0.1 - - [26/Mar/2026 13:01:03] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+2026-03-26 13:02:35,495 - INFO - 127.0.0.1 - - [26/Mar/2026 13:02:35] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 13:03:14,739 - INFO - Nuevo usuario registrado - ID: 3, Email: leslimichel471@gmail.com
+2026-03-26 13:03:14,741 - INFO - 127.0.0.1 - - [26/Mar/2026 13:03:14] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-26 13:03:14,796 - INFO - 127.0.0.1 - - [26/Mar/2026 13:03:14] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:03:40,842 - INFO - Login exitoso - ID: 3, Email: leslimichel471@gmail.com
+2026-03-26 13:03:40,844 - INFO - 127.0.0.1 - - [26/Mar/2026 13:03:40] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:03:40,871 - ERROR - Error: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-26 13:03:40,875 - INFO - 127.0.0.1 - - [26/Mar/2026 13:03:40] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+2026-03-26 13:04:13,922 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 13:04:13,924 - INFO - 127.0.0.1 - - [26/Mar/2026 13:04:13] "[35m[1mGET /jdskadhj HTTP/1.1[0m" 500 -
+2026-03-26 13:05:13,732 - ERROR - Error: 403 Forbidden: You don't have the permission to access the requested resource. It is either read-protected or not readable by the server.
+2026-03-26 13:05:13,734 - INFO - 127.0.0.1 - - [26/Mar/2026 13:05:13] "[35m[1mGET /profile HTTP/1.1[0m" 500 -
+2026-03-26 13:07:22,833 - INFO -  * Detected change in 'C:\\Users\\brent\\OneDrive\\Documentos\\VisualStudio\\Flask_auth_app\\project\\main.py', reloading
+2026-03-26 13:07:25,780 - INFO - Inicio de la aplicación
+2026-03-26 13:07:29,868 - WARNING -  * Debugger is active!
+2026-03-26 13:07:29,876 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 13:08:36,403 - INFO - Inicio de la aplicación
+2026-03-26 13:08:37,963 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 13:08:37,963 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 13:08:37,966 - INFO -  * Restarting with stat
+2026-03-26 13:08:40,356 - INFO - Inicio de la aplicación
+2026-03-26 13:08:41,793 - WARNING -  * Debugger is active!
+2026-03-26 13:08:41,797 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 13:08:41,848 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 13:08:41,849 - INFO - 127.0.0.1 - - [26/Mar/2026 13:08:41] "[35m[1mGET /index HTTP/1.1[0m" 500 -
+2026-03-26 13:08:49,733 - INFO - 127.0.0.1 - - [26/Mar/2026 13:08:49] "GET / HTTP/1.1" 200 -
+2026-03-26 13:09:39,268 - INFO - 127.0.0.1 - - [26/Mar/2026 13:09:39] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:09:47,799 - WARNING - Intento fallido de login - Email: juan@example.com
+2026-03-26 13:09:47,805 - INFO - 127.0.0.1 - - [26/Mar/2026 13:09:47] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:09:47,819 - INFO - 127.0.0.1 - - [26/Mar/2026 13:09:47] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:10:02,458 - INFO - 127.0.0.1 - - [26/Mar/2026 13:10:02] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 13:10:25,835 - INFO - 127.0.0.1 - - [26/Mar/2026 13:10:25] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:10:34,974 - INFO - 127.0.0.1 - - [26/Mar/2026 13:10:34] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 13:11:08,968 - WARNING - Intento de registro con correo existente: leslimichel471@gmail.com
+2026-03-26 13:11:08,988 - INFO - 127.0.0.1 - - [26/Mar/2026 13:11:08] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-26 13:11:09,012 - INFO - 127.0.0.1 - - [26/Mar/2026 13:11:09] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 13:11:14,250 - INFO - 127.0.0.1 - - [26/Mar/2026 13:11:14] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:11:41,026 - INFO - Login exitoso - ID: 3, Email: leslimichel471@gmail.com
+2026-03-26 13:11:41,029 - INFO - 127.0.0.1 - - [26/Mar/2026 13:11:41] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:11:41,060 - INFO - 127.0.0.1 - - [26/Mar/2026 13:11:41] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:14:31,761 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 13:14:31,763 - INFO - 127.0.0.1 - - [26/Mar/2026 13:14:31] "[35m[1mGET /error HTTP/1.1[0m" 500 -
+2026-03-26 13:14:43,279 - INFO - 127.0.0.1 - - [26/Mar/2026 13:14:43] "GET / HTTP/1.1" 200 -
+2026-03-26 13:20:07,696 - INFO - 127.0.0.1 - - [26/Mar/2026 13:20:07] "GET / HTTP/1.1" 200 -
+2026-03-26 13:20:11,469 - INFO - Usuario cerró sesión
+2026-03-26 13:20:11,472 - INFO - 127.0.0.1 - - [26/Mar/2026 13:20:11] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 13:20:11,487 - INFO - 127.0.0.1 - - [26/Mar/2026 13:20:11] "GET / HTTP/1.1" 200 -
+2026-03-26 13:20:14,022 - INFO - 127.0.0.1 - - [26/Mar/2026 13:20:14] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:20:39,375 - INFO - Login exitoso - ID: 3, Email: leslimichel471@gmail.com
+2026-03-26 13:20:39,377 - INFO - 127.0.0.1 - - [26/Mar/2026 13:20:39] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:20:39,394 - INFO - 127.0.0.1 - - [26/Mar/2026 13:20:39] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:21:19,396 - INFO - 127.0.0.1 - - [26/Mar/2026 13:21:19] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:21:56,258 - INFO - 127.0.0.1 - - [26/Mar/2026 13:21:56] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:22:00,669 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 13:22:00,670 - INFO - 127.0.0.1 - - [26/Mar/2026 13:22:00] "[35m[1mGET /admin HTTP/1.1[0m" 500 -
+2026-03-26 13:22:07,714 - INFO - 127.0.0.1 - - [26/Mar/2026 13:22:07] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:22:09,619 - INFO - 127.0.0.1 - - [26/Mar/2026 13:22:09] "GET / HTTP/1.1" 200 -
+2026-03-26 13:22:11,726 - INFO - Usuario cerró sesión
+2026-03-26 13:22:11,730 - INFO - 127.0.0.1 - - [26/Mar/2026 13:22:11] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 13:22:11,804 - INFO - 127.0.0.1 - - [26/Mar/2026 13:22:11] "GET / HTTP/1.1" 200 -
+2026-03-26 13:22:43,293 - INFO - 127.0.0.1 - - [26/Mar/2026 13:22:43] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 13:22:46,226 - INFO - 127.0.0.1 - - [26/Mar/2026 13:22:46] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:23:13,140 - INFO - Login exitoso - ID: 3, Email: leslimichel471@gmail.com
+2026-03-26 13:23:13,145 - INFO - 127.0.0.1 - - [26/Mar/2026 13:23:13] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:23:13,197 - INFO - 127.0.0.1 - - [26/Mar/2026 13:23:13] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:23:54,825 - INFO - 127.0.0.1 - - [26/Mar/2026 13:23:54] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:24:30,565 - INFO - Usuario cerró sesión
+2026-03-26 13:24:30,590 - INFO - 127.0.0.1 - - [26/Mar/2026 13:24:30] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-26 13:24:30,622 - INFO - 127.0.0.1 - - [26/Mar/2026 13:24:30] "GET / HTTP/1.1" 200 -
+2026-03-26 13:30:50,107 - INFO - Inicio de la aplicación
+2026-03-26 13:30:51,862 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 13:30:51,863 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 13:30:51,866 - INFO -  * Restarting with stat
+2026-03-26 13:30:55,091 - INFO - Inicio de la aplicación
+2026-03-26 13:30:57,028 - WARNING -  * Debugger is active!
+2026-03-26 13:30:57,037 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 13:31:03,587 - INFO - 127.0.0.1 - - [26/Mar/2026 13:31:03] "GET / HTTP/1.1" 200 -
+2026-03-26 13:31:11,715 - INFO - 127.0.0.1 - - [26/Mar/2026 13:31:11] "GET / HTTP/1.1" 200 -
+2026-03-26 13:31:12,847 - INFO - 127.0.0.1 - - [26/Mar/2026 13:31:12] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:31:27,626 - WARNING - Intento fallido de login - Email: juan@example.com
+2026-03-26 13:31:27,631 - INFO - 127.0.0.1 - - [26/Mar/2026 13:31:27] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:31:27,656 - INFO - 127.0.0.1 - - [26/Mar/2026 13:31:27] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:31:38,756 - INFO - 127.0.0.1 - - [26/Mar/2026 13:31:38] "GET / HTTP/1.1" 200 -
+2026-03-26 13:32:37,144 - INFO - Inicio de la aplicación
+2026-03-26 13:32:38,811 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-26 13:32:38,812 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-26 13:32:38,814 - INFO -  * Restarting with stat
+2026-03-26 13:32:41,333 - INFO - Inicio de la aplicación
+2026-03-26 13:32:43,002 - WARNING -  * Debugger is active!
+2026-03-26 13:32:43,006 - INFO -  * Debugger PIN: 750-540-742
+2026-03-26 13:32:57,777 - INFO - 127.0.0.1 - - [26/Mar/2026 13:32:57] "GET / HTTP/1.1" 200 -
+2026-03-26 13:33:02,967 - INFO - 127.0.0.1 - - [26/Mar/2026 13:33:02] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:33:15,546 - WARNING - Intento fallido de login - Email: juan@example.com
+2026-03-26 13:33:15,553 - INFO - 127.0.0.1 - - [26/Mar/2026 13:33:15] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:33:15,568 - INFO - 127.0.0.1 - - [26/Mar/2026 13:33:15] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:33:31,050 - INFO - 127.0.0.1 - - [26/Mar/2026 13:33:31] "GET /security/register HTTP/1.1" 200 -
+2026-03-26 13:33:56,222 - INFO - Nuevo usuario registrado - ID: 4, Email: mishelv475@gmail.com
+2026-03-26 13:33:56,263 - INFO - 127.0.0.1 - - [26/Mar/2026 13:33:56] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-26 13:33:56,283 - INFO - 127.0.0.1 - - [26/Mar/2026 13:33:56] "GET /security/login HTTP/1.1" 200 -
+2026-03-26 13:34:24,837 - INFO - Login exitoso - ID: 4, Email: mishelv475@gmail.com
+2026-03-26 13:34:24,846 - INFO - 127.0.0.1 - - [26/Mar/2026 13:34:24] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-26 13:34:24,877 - INFO - 127.0.0.1 - - [26/Mar/2026 13:34:24] "GET /profile HTTP/1.1" 200 -
+2026-03-26 13:34:52,588 - ERROR - Error: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2026-03-26 13:34:52,592 - INFO - 127.0.0.1 - - [26/Mar/2026 13:34:52] "[35m[1mGET /prof HTTP/1.1[0m" 500 -
